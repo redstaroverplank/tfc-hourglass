@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.plank.tfchourglass.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "tfc_hourglass.refmap.json",
+  "mixins": [
+    "ServerCalendarMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
